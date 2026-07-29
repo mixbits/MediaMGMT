@@ -1,0 +1,58 @@
+# --- Python -----------------------------------------------------------------
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Node -------------------------------------------------------------------
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# --- Generated launchers (deploy.ps1 / deploy.sh own these) ------------------
+*.lnk
+*.desktop
+app.exe
+packaging/mediashrink.desktop
+
+# --- Runtime output ---------------------------------------------------------
+# Keep the folders (via .gitkeep) but never the media inside them.
+media/*
+!media/.gitkeep
+output/*
+!output/.gitkeep
+
+# --- Logs and scratch -------------------------------------------------------
+# logs/changelog.md and debug/troubleshooting.md are tracked docs - only
+# machine-generated output is ignored here.
+*.log
+*.err
+logs/*.log
+debug/debug.txt
+debug/prompts.txt
+
+# --- Temp / partial encode artifacts ----------------------------------------
+*.tmp
+*.part
+*.partial
+*.bak
+*~
+
+# --- Media (never commit sources or encodes) --------------------------------
+*.mkv
+*.mp4
+*.m4v
+*.mov
+*.avi
+*.wmv
+*.webm
+*.ts
+*.m2ts
+
+# --- OS / editor cruft ------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

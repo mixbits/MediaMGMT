@@ -1,0 +1,21 @@
+# Normalise line endings so a clone works on the OS it lands on.
+# Without this, a Windows contributor can commit CRLF into a shell script and
+# Linux then fails with: bad interpreter: /usr/bin/env bash^M
+* text=auto
+
+# POSIX shell scripts must be LF on every platform, always.
+*.sh            text eol=lf
+*.desktop.in    text eol=lf
+
+# Windows scripts are happiest as CRLF.
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+*.ps1           text eol=crlf
+
+# Binary assets — never touch these.
+*.png           binary
+*.ico           binary
+*.jpg           binary
+*.gif           binary
+*.mkv           binary
+*.mp4           binary

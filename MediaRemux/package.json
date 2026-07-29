@@ -1,0 +1,13 @@
+{
+  "name": "mediaremux",
+  "version": "1.0.0",
+  "description": "Lossless container conversion — remux to MP4/MKV without re-encoding (Windows + Linux)",
+  "private": true,
+  "scripts": {
+    "bins": "node scripts/resolve_bins.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  }
+}

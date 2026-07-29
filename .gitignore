@@ -1,0 +1,50 @@
+# Private / local-only material — never publish
+NotOnGitHub/
+.claude/
+.cursor/
+
+# Per-app dependencies (recreated by each app's deploy script)
+venv/
+.venv/
+node_modules/
+package-lock.json
+
+# Python bytecode / build artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated launcher entry points (deploy writes these with absolute paths)
+*.lnk
+*.desktop
+!packaging/*.desktop.in
+
+# Runtime output and logs — the curated logs/changelog.md files stay tracked
+output/
+logs/*.log
+logs/*.txt
+logs/operations.md
+*.partial
+debug/*.log
+
+# MediaRename undo manifests contain real user file paths
+MediaRename/data/operations/*.json
+
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Secrets — belt and braces; nothing here should ever exist
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json

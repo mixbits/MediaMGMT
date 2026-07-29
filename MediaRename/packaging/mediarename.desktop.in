@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=MediaRename
+Comment=Batch TV episode renamer - preview every change, undo any run
+Exec=@ROOT@/app.sh --gui
+Path=@ROOT@
+Icon=@ROOT@/images/icon.png
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+StartupWMClass=MediaRename

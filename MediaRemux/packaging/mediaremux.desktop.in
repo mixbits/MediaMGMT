@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=MediaRemux
+Comment=Lossless container conversion - remux to MP4/MKV without re-encoding
+Exec=@ROOT@/app.sh --gui
+Path=@ROOT@
+Icon=@ROOT@/images/icon.png
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+StartupWMClass=MediaRemux

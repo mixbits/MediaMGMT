@@ -1,0 +1,7 @@
+# MediaRename Python dependencies (installed into ./venv by deploy.sh / deploy.ps1)
+typer>=0.12.0
+rich>=13.7.0
+# Pillow resamples images/icon.png into the icon sizes the window manager wants
+# (16-256px) so the title bar, Alt-Tab and taskbar entries stay crisp. Without
+# it the GUI falls back to coarse power-of-two subsampling.
+Pillow>=10.0.0

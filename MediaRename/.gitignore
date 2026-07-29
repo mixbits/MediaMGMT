@@ -1,0 +1,42 @@
+# ---- Python -----------------------------------------------------------------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- Deploy-generated launcher artefacts ------------------------------------
+# Built by deploy.ps1 / deploy.sh with absolute paths baked in - never portable.
+*.lnk
+*.desktop
+.venv_path
+# packaging/mediarename.desktop.in is the template and IS tracked (see negation).
+!packaging/*.desktop.in
+
+# ---- Runtime data: undo manifests -------------------------------------------
+# op_*.json manifests record REAL absolute source/destination paths from the
+# machine that ran the rename. They are runtime state, not source. Never commit.
+data/operations/*.json
+data/operations/*.json.tmp
+!data/operations/.gitkeep
+
+# ---- Runtime logs -----------------------------------------------------------
+# logs/changelog.md and debug/troubleshooting.md are curated docs and ARE tracked.
+logs/*.log
+logs/operations.md
+
+# ---- Secrets ----------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# ---- OS / editor junk -------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/

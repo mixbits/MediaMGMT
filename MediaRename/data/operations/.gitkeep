@@ -1,0 +1,2 @@
+# Keeps data/operations/ present on a fresh clone.
+# Undo manifests (op_*.json) are runtime state and are gitignored.

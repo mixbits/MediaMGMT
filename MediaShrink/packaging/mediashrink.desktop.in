@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=MediaShrink
+Comment=Compress movies to 1080P H.265 (HEVC) 10-bit 5.1
+Exec=@ROOT@/app.sh
+Path=@ROOT@
+Icon=@ROOT@/images/icon.png
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+StartupWMClass=MediaShrink

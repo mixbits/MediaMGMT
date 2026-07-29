@@ -1,0 +1,42 @@
+# --- Dependencies (platform-specific; recreate with deploy.ps1 / deploy.sh) ---
+node_modules/
+venv/
+package-lock.json
+
+# --- Python bytecode / caches ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Generated launchers and desktop entries (contain absolute paths) ---
+# The tracked template packaging/mediamerge.desktop.in is kept.
+*.lnk
+*.desktop
+!packaging/mediamerge.desktop.in
+
+# --- Runtime output ---
+output/
+media/
+batch/*.txt
+!batch/queue.txt
+
+# --- Logs: logs/changelog.md is tracked documentation, runtime logs are not ---
+logs/*.log
+logs/*.txt
+
+# --- Temp / partial files ---
+*.tmp
+*.temp
+*.part
+*.partial
+.concat-*.txt
+*.stackdump
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/

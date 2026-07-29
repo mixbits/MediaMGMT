@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2026 MediaMGMT contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+THIRD-PARTY COMPONENTS
+
+The MIT terms above cover the source code in this repository only.
+
+This repository does not bundle, vendor, or redistribute FFmpeg. Four of the
+five applications (MediaMerge, MediaRemux, MediaShrink, MediaSplitter) fetch
+static FFmpeg and FFprobe builds at deploy time via the npm packages
+`ffmpeg-static` and `ffprobe-static`, installing them into each application's
+own `node_modules/` directory. Those binaries are downloaded to the user's
+machine by the deploy script and are governed by their own licenses -- FFmpeg
+is licensed under the LGPL or GPL depending on how the build was configured.
+The applications invoke them as separate processes through FFmpeg's documented
+command-line interface.
+
+If you redistribute a deployed copy of any application -- that is, a copy with
+`node_modules/` already populated -- you are redistributing those FFmpeg
+binaries and are responsible for complying with their license terms.
+
+Python dependencies are installed at deploy time from PyPI into each
+application's own `venv/` and are likewise governed by their own licenses.

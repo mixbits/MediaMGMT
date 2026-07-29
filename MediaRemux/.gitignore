@@ -1,0 +1,27 @@
+# --- Python (project-local venv created by deploy) ---------------------------
+venv/
+__pycache__/
+*.py[cod]
+
+# --- Node (ffmpeg-static / ffprobe-static fetched by deploy) -----------------
+node_modules/
+package-lock.json
+
+# --- Branded launchers rendered by deploy (they store absolute paths) --------
+*.lnk
+*.desktop
+
+# --- Legacy bundled-tool directories (pre-npm builds) ------------------------
+/bin/
+/vendor/
+
+# --- Runtime output ----------------------------------------------------------
+# logs/changelog.md and debug/troubleshooting.md are tracked docs - do NOT ignore.
+logs/*.log
+logs/summary_*.txt
+output/
+*.partial
+
+# --- OS / editor noise -------------------------------------------------------
+.DS_Store
+Thumbs.db

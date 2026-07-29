@@ -1,0 +1,5 @@
+# MediaShrink Python dependencies
+# Tkinter ships with the official Windows Python installer (ensure tcl/tk is included).
+# Runtime encode tooling (FFmpeg/FFprobe) is provided via Node packages in package.json.
+
+# Reserved for future pure-Python helpers (keep deploy.ps1 working even if empty of pins).

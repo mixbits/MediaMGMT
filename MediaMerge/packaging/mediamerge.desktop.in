@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MediaMerge
+Comment=Validate and merge video files
+# Exec and Icon are rewritten to absolute paths by deploy.sh on Linux.
+Exec=PLACEHOLDER_EXEC
+Icon=PLACEHOLDER_ICON
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+StartupNotify=true
+StartupWMClass=Mediamerge

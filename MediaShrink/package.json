@@ -1,0 +1,13 @@
+{
+  "name": "mediashrink",
+  "version": "1.0.0",
+  "description": "Media compressor — 1080P H.265 (HEVC) 10-bit 5.1 (Windows + Linux)",
+  "private": true,
+  "scripts": {
+    "bins": "node scripts/resolve_bins.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  }
+}

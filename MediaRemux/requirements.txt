@@ -1,0 +1,12 @@
+# MediaRemux — Python dependencies
+# Installed ONLY into the project-local ./venv by deploy.sh / deploy.ps1.
+# Never install these system-wide for this application.
+#
+# IMPORTANT: tkinter is part of the Python standard library (Tcl/Tk bindings).
+# It is NOT published on PyPI and cannot be `pip install`ed. Deploy creates
+# ./venv from a base interpreter that already supports `import tkinter`, then
+# installs the pip packages listed below into that venv.
+#
+# Add pip-installable packages under this line (one per line, with pins as needed):
+
+# (none required yet — GUI uses stdlib tkinter only)

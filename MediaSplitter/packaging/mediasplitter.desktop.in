@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MediaSplitter
+Comment=Split one video into 2-5 segments with frame-accurate cuts
+Exec=@ROOT@/app.sh --gui
+Icon=@ROOT@/images/icon.png
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+StartupWMClass=MediaSplitter
